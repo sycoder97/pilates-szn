@@ -878,7 +878,235 @@
       "website": "https://www.chapelstudiopilates.co.uk",
       "lastVerified": "2026-06-15",
       "image": "https://cdn.prod.website-files.com/688a18c9d5f0ac4389a047b9/68caead3a0b9a9bec2543d44_CS%20Open%20Graph.jpg"
+    },
+    {
+      "name": "Aligné Studio",
+      "zone": "C",
+      "areas": "Great Portland Street",
+      "types": [
+        "Reformer",
+        "Classical",
+        "Infrared Mat"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": null,
+      "packages": null,
+      "website": "https://alignestudio.com",
+      "lastVerified": "2026-11-01",
+      "candidate": true
+    },
+    {
+      "name": "Pink Pilates",
+      "zone": "E",
+      "areas": "Royal Wharf",
+      "types": [
+        "Reformer"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": null,
+      "packages": "The website mentions 'Packages' in the navigation, and links to a 'prices' page, but specific pricing details are not present in the provided HTML. The 'Why Join the Pink Pilates Community?' section mentions 'Classes' and 'Parties' as offerings.",
+      "website": "https://pinkpilates.co.uk",
+      "lastVerified": "2026-11-01",
+      "candidate": true
+    },
+    {
+      "name": "Rose Reform",
+      "zone": "W",
+      "areas": "Fulham",
+      "types": [
+        "Reformer"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": null,
+      "packages": null,
+      "website": "https://rosereform.co.uk",
+      "lastVerified": "2026-11-01",
+      "candidate": true
+    },
+    {
+      "name": "Reform Room",
+      "zone": "N",
+      "areas": "Muswell Hill, Palmers Green",
+      "types": [
+        "Reformer"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": null,
+      "packages": null,
+      "website": "https://reformroom.co.uk",
+      "lastVerified": "2026-11-01",
+      "candidate": true
+    },
+    {
+      "name": "Pi Studios",
+      "zone": "S",
+      "areas": "Battersea",
+      "types": [
+        "Reformer",
+        "Mat",
+        "Tower"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": null,
+      "packages": "Classes are offered in small groups on Reformer, Tower, Wunda Chair, and Mat. Private 1:1 sessions are also available.",
+      "website": "https://pistudios.co.uk",
+      "lastVerified": "2026-11-01",
+      "candidate": true
+    },
+    {
+      "name": "Sol House",
+      "zone": "C",
+      "areas": "Central London",
+      "types": [
+        "Reformer"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": null,
+      "packages": "Private 1:1 Sessions: Single Session, 4-Class Package, 8-Class Package, 12-Class Package. Sol House Memberships: Limited spots, tailored progress.",
+      "website": "https://solhouse.co.uk",
+      "lastVerified": "2026-11-01",
+      "candidate": true
+    },
+    {
+      "name": "Pilates in the Clouds",
+      "zone": "W",
+      "areas": "Notting Hill (private), Knightsbridge (public)",
+      "types": [
+        "Reformer",
+        "Mat"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": null,
+      "packages": "No specific package or membership pricing found in the provided HTML.",
+      "website": "https://pilatesintheclouds.com",
+      "lastVerified": "2026-11-01",
+      "candidate": true
+    },
+    {
+      "name": "Every Pilates",
+      "zone": "S, E, N",
+      "areas": "Clapham, Shoreditch, Angel",
+      "types": [
+        "Reformer",
+        "Sculpt",
+        "Form",
+        "Spicy",
+        "Strong",
+        "Melt",
+        "Prenatal",
+        "Postnatal"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": "Two Class Teaser, £40",
+      "packages": "Two Week Taster, £99. Memberships include limited-edition merch, exclusive invites to members-only events, and access to sponsored community moments.",
+      "website": "https://everypilates.co.uk",
+      "lastVerified": "2026-11-01",
+      "candidate": true
+    },
+    {
+      "name": "Yours",
+      "zone": "E",
+      "areas": "Shoreditch",
+      "types": [
+        "Infrared Pilates"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": null,
+      "packages": null,
+      "website": "https://yours.studio",
+      "lastVerified": "2026-11-01",
+      "candidate": true
+    },
+    {
+      "name": "SR Pilates",
+      "zone": "W",
+      "areas": "Notting Hill (W11)",
+      "types": [
+        "Classical",
+        "Reformer"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": null,
+      "packages": null,
+      "website": "https://sr-pilates.com",
+      "lastVerified": "2026-11-01",
+      "candidate": true
+    },
+    {
+      "name": "James Shaw Pilates London",
+      "zone": "C",
+      "areas": "Fitzrovia",
+      "types": [
+        "Classical",
+        "Reformer",
+        "Tower",
+        "Mat",
+        "Mixed Apparatus"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": null,
+      "packages": null,
+      "website": "https://jamesshawpilates.com",
+      "lastVerified": "2026-11-01",
+      "candidate": true
+    },
+    {
+      "name": "Enmei",
+      "zone": "W",
+      "areas": "Fulham Rd, Chelsea",
+      "types": [
+        "Reformer"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": null,
+      "packages": null,
+      "website": "https://enmei.co.uk",
+      "lastVerified": "2026-11-01",
+      "candidate": true
+    },
+    {
+      "name": "Studio Fix",
+      "zone": "W",
+      "areas": "Kensington High Street",
+      "types": [
+        "Pilates",
+        "Strength Training"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": null,
+      "packages": null,
+      "website": "https://studiofix.co.uk",
+      "lastVerified": "2026-11-01",
+      "candidate": true
+    },
+    {
+      "name": "Sunday Sporting Club",
+      "zone": "C",
+      "areas": "Marylebone",
+      "types": [
+        "Reformer"
+      ],
+      "lat": null,
+      "lng": null,
+      "intro": null,
+      "packages": null,
+      "website": "https://sundaysportingclub.com",
+      "lastVerified": "2026-11-01",
+      "candidate": true
     }
   ],
-  "generatedAt": "2026-06-29"
+  "generatedAt": "2026-11-01"
 }
